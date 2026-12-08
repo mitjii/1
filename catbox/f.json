@@ -452,7 +452,14 @@
           "id": "PPATH-311",
           "name": "Diseases of Field & Horticultural Crops and their Management",
           "code": "PPATH-311 • 3(2+1) Credits",
-          "notes": [],
+          "notes": [
+            {
+              "id": "res_1796735719591",
+              "title": "Disease & horticulture crops MCQ",
+              "size": "",
+              "url": "https://files.catbox.moe/0ubh8s.pdf"
+            }
+          ],
           "books": []
         },
         {
